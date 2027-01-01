@@ -11,7 +11,10 @@ rul_env\
 .Python
 build/
 # Personal backup copies
-Notebook/*-backup.ipynb
+Notebook/*-backup.ipynb/
+mlflow.db/ 
+mlruns/ 
+before_mlflow.txt/
 develop-eggs/
 dist/
 downloads/
