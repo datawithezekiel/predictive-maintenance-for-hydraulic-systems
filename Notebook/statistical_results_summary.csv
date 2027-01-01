@@ -1,0 +1,22 @@
+Research question,Test,H0,H1,Statistic,p-value,Effect size,Decision,Interpretation
+RQ2,Levene,Vibration variance is equal in normal and anomaly readings,Vibration variance differs between normal and anomaly readings,97.359,<0.001,-,Reject H0,Vibration variance differs between normal and anomaly readings
+RQ2,Welch's t-test,Mean vibration is equal in normal and anomaly readings,Mean vibration differs between normal and anomaly readings,4.364,<0.001,Cohen's d = 0.66,Reject H0,Mean vibration differs between normal and anomaly readings
+RQ2,Mann-Whitney U,Vibration has the same distribution in normal and anomaly readings,Vibration distribution differs between normal and anomaly readings,32935.0,<0.001,Rank-biserial = 0.66,Reject H0,Vibration distribution differs between normal and anomaly readings
+RQ1,Shapiro-Wilk (pressure_bar),pressure_bar is normally distributed,pressure_bar is not normally distributed,0.642,<0.001,-,Reject H0,pressure_bar is not normally distributed
+RQ1,Shapiro-Wilk (temp_celsius),temp_celsius is normally distributed,temp_celsius is not normally distributed,0.752,<0.001,-,Reject H0,temp_celsius is not normally distributed
+RQ1,Shapiro-Wilk (flow_lpm),flow_lpm is normally distributed,flow_lpm is not normally distributed,0.592,<0.001,-,Reject H0,flow_lpm is not normally distributed
+RQ1,Shapiro-Wilk (vibration_x_g),vibration_x_g is normally distributed,vibration_x_g is not normally distributed,0.173,<0.001,-,Reject H0,vibration_x_g is not normally distributed
+RQ1,Shapiro-Wilk (vibration_y_g),vibration_y_g is normally distributed,vibration_y_g is not normally distributed,0.171,<0.001,-,Reject H0,vibration_y_g is not normally distributed
+RQ1,Shapiro-Wilk (pump_rpm),pump_rpm is normally distributed,pump_rpm is not normally distributed,0.319,<0.001,-,Reject H0,pump_rpm is not normally distributed
+RQ1,Shapiro-Wilk (rul_hours),rul_hours is normally distributed,rul_hours is not normally distributed,0.685,<0.001,-,Reject H0,rul_hours is not normally distributed
+RQ3,Levene,Temperature variance is equal across fluid types,Temperature variance differs between fluid types,0.024,0.878,-,Do not reject H0,Not enough evidence that: Temperature variance differs between fluid types
+RQ3,Welch's ANOVA,Mean temperature is equal across fluid types,At least one fluid type has a different mean temperature,0.005,0.941,eta squared = 0.00,Do not reject H0,Not enough evidence that: At least one fluid type has a different mean temperature
+RQ3,Kruskal-Wallis,Temperature has the same distribution across fluid types,At least one fluid type has a different temperature distribution,0.1,0.752,epsilon squared = 0.00,Do not reject H0,Not enough evidence that: At least one fluid type has a different temperature distribution
+RQ4,Pearson (days_since_last_maintenance),days_since_last_maintenance has no linear correlation with RUL,days_since_last_maintenance has a linear correlation with RUL,-0.79,<0.001,r = -0.79,Reject H0,days_since_last_maintenance has a linear correlation with RUL
+RQ4,Spearman (days_since_last_maintenance),days_since_last_maintenance has no monotonic correlation with RUL,days_since_last_maintenance has a monotonic correlation with RUL,-0.806,<0.001,rho = -0.81,Reject H0,days_since_last_maintenance has a monotonic correlation with RUL
+RQ4,Pearson (temp_celsius),temp_celsius has no linear correlation with RUL,temp_celsius has a linear correlation with RUL,-0.327,<0.001,r = -0.33,Reject H0,temp_celsius has a linear correlation with RUL
+RQ4,Spearman (temp_celsius),temp_celsius has no monotonic correlation with RUL,temp_celsius has a monotonic correlation with RUL,-0.5,<0.001,rho = -0.50,Reject H0,temp_celsius has a monotonic correlation with RUL
+RQ4,Pearson (vibration_x_g),vibration_x_g has no linear correlation with RUL,vibration_x_g has a linear correlation with RUL,-0.182,<0.001,r = -0.18,Reject H0,vibration_x_g has a linear correlation with RUL
+RQ4,Spearman (vibration_x_g),vibration_x_g has no monotonic correlation with RUL,vibration_x_g has a monotonic correlation with RUL,-0.109,0.011,rho = -0.11,Reject H0,vibration_x_g has a monotonic correlation with RUL
+RQ5,Chi-square,Fluid type and anomaly days are independent,Fluid type and anomaly days are associated,0.0,1.0,Cramer's V = 0.00,Do not reject H0,Not enough evidence that: Fluid type and anomaly days are associated
+RQ6,Ljung-Box (HPU_01),Daily vibration has no autocorrelation,Daily vibration is autocorrelated over time,137.038,<0.001,lag-1 autocorrelation = 0.88,Reject H0,Daily vibration is autocorrelated over time

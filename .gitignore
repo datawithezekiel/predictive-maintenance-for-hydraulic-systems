@@ -10,6 +10,8 @@ rul_env\
 # Distribution / packaging
 .Python
 build/
+# Personal backup copies
+Notebook/*-backup.ipynb
 develop-eggs/
 dist/
 downloads/
