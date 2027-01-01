@@ -12,6 +12,11 @@ rul_env\
 build/
 # Personal backup copies
 Notebook/*-backup.ipynb/
+# Personal backup copies
+Notebook/*-backup.ipynb
+mlflow.db
+mlruns/
+before_mlflow.txt
 mlflow.db/ 
 mlruns/ 
 before_mlflow.txt/
